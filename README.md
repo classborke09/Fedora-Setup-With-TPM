@@ -68,6 +68,12 @@ systemd-cryptenroll /dev/disk/by-uuid/encryptpartitionuuid --tpm2-pcrs=7 --tpm2-
 sudo akmods --force --rebuild
 ```
 
+**Firefox**
+* Remove fedora search from firefox
+```
+sudo rm -f /usr/lib64/firefox/browser/defaults/preferences/firefox-redhat-default-prefs.js
+```
+
 **Steam**
 * If you have a low fps in vulkan games, for me like Counter Strike 2 despite the game use dedicated GPU as primary render instead of integrated GPU, use this command in Launch Option:
 ```
